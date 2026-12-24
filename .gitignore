@@ -1,0 +1,19 @@
+
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+
+# Sensitive files
+*.tfvars
+*.tfvars.json
+*.pem
+*.key
+
+# Local override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
