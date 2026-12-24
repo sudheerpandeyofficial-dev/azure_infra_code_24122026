@@ -59,12 +59,13 @@ Public IP	Provides public network addressing
 NIC	Connects VM to the subnet
 Linux VM	Hosts the Ubuntu operating system
 Remote Backend	Stores Terraform state in Azure Storage
-📂 Project Structure
-text
+
+## 📂 Project Structure
+
+```text
 azure_infra_code_24122026/
 │
 ├── enviroments/
-│   │
 │   └── dev/
 │       ├── main.tf
 │       ├── variables.tf
@@ -72,20 +73,15 @@ azure_infra_code_24122026/
 │       └── backend.tf
 │
 ├── modules/
-│   │
 │   ├── resource_group/
-│   │
 │   ├── virtual_network/
-│   │
 │   ├── subnet/
-│   │
 │   ├── azurerm_public_ip/
-│   │
 │   └── azurerm_linux_machin/
 │
 ├── .gitignore
-│
 └── README.md
+```
 
 
 Note: The folder names above describe the intended organization. Adjust individual names and files to match the actual repository contents.
